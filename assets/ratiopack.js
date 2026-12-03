@@ -633,6 +633,17 @@
     }
 
     syncProUi();
+
+    try {
+      const sp = new URLSearchParams(global.location.search);
+      if (sp.get("sample") === "1" && btnSample) {
+        setTimeout(() => {
+          btnSample.click();
+          const toolEl = document.getElementById("tool");
+          if (toolEl) toolEl.scrollIntoView({ behavior: "smooth" });
+        }, 120);
+      }
+    } catch (_) {}
   }
 
   global.RatioPack = { RATIOS, patchJpeg300Dpi, createZip, initApp };

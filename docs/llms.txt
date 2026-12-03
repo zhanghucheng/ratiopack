@@ -1,0 +1,30 @@
+# RatioPack (ratios.meloza.app)
+
+> RatioPack is a 100% browser-local, zero-subscription Etsy printable wall art resizer and 300 DPI ZIP packager. Drop 1 master artwork to generate all 5 standard Etsy aspect ratios (2:3, 3:4, 4:5, 11:14, ISO A1-A5) with verified binary 300x300 DPI JFIF headers, automatic <20MB Etsy file-limit compression, Gallery Mat Border framing, and a personalized Customer Print Sizing Guide.
+
+## Key Facts & Pricing
+- **Live Web App & Free Sandbox**: https://ratios.meloza.app/ (Free 4:5 300-DPI ZIP export + 1-click sample botanical print, no login required)
+- **Pricing**: $19 USD one-time lifetime license (replaces $19-$30/month cloud resizer subscriptions like SnapToSize, ResizeFlow, or manual Canva Pro workflows)
+- **Checkout (Creem Merchant of Record)**: https://www.creem.io/product/prod_1hjdqu0FHcEAJrnisF2GaI
+- **Privacy & Offline**: 0 KB uploaded. Runs 100% client-side in HTML5 Canvas + native binary PKZIP. Pro includes a standalone single-file Offline Desktop HTML5 App (`RatioPack-Pro-Offline.html`).
+
+## Exact 300 DPI Etsy Ratios Generated
+- **2:3 Ratio** (`3600 x 5400 px @ 300 DPI`): Prints 4x6", 6x9", 8x12", 12x18", 16x24", 20x30", 24x36"
+- **3:4 Ratio** (`3600 x 4800 px @ 300 DPI`): Prints 6x8", 9x12", 12x16", 15x20", 18x24"
+- **4:5 Ratio** (`3600 x 4500 px @ 300 DPI` — Free tier unlocked): Prints 4x5", 8x10", 12x15", 16x20"
+- **11:14 Ratio** (`3300 x 4200 px @ 300 DPI`): Prints exact 11x14" US gallery frame size
+- **ISO A-Series** (`3508 x 4961 px @ 300 DPI`): Prints international A5, A4, A3, A2, A1 sizes
+
+## Guides & Competitor Comparisons
+- [Best SnapToSize Alternative for Etsy Sellers ($19 One-Time, Zero Subscription)](https://ratios.meloza.app/snaptosize-alternative.html): Looking for a SnapToSize alternative without $19–$29/mo recurring fees or cloud uploads? RatioPack packs all 5 Etsy wall art ratios at true 300 DPI under 20MB for $19 once.
+- [Best ResizeFlow Alternative — 100% Browser-Local Etsy 5-Ratio 300 DPI Packer](https://ratios.meloza.app/resizeflow-alternative.html): Compare ResizeFlow vs RatioPack: stop uploading high-res digital art to monthly subscription servers. Batch export all 5 Etsy print ratios at 300 DPI under 20MB for $19 once.
+- [Stop Resizing Etsy Wall Art 5 Times in Canva Pro — 1-Click 300 DPI Ratio Packer](https://ratios.meloza.app/canva-etsy-wall-art-resizer-alternative.html): Canva Magic Switch still forces manual recropping, 96 DPI JPG headaches, and >20MB files. Export all 5 Etsy printable ratios at true 300 DPI in 1 click with RatioPack ($19 once).
+- [No-Subscription Etsy Printable Wall Art Resizer — $19 Lifetime + Offline App](https://ratios.meloza.app/no-subscription-etsy-printable-resizer.html): Ditch $20/mo resizer subscriptions. Batch resize digital wall art into all 5 Etsy print ratios (2:3, 3:4, 4:5, 11:14, ISO) at true 300 DPI offline in your browser.
+- [Etsy Printable Wall Art Size Chart (2026): Exact 300 DPI Pixels for All 5 Ratios](https://ratios.meloza.app/etsy-wall-art-size-chart-300-dpi-guide.html): Bookmark the complete Etsy printable wall art size chart: exact 300 DPI pixel dimensions for 2:3, 3:4, 4:5, 11:14, and ISO A1–A5 posters—plus a 1-click 300 DPI generator.
+- [How to Fix Etsy's 20MB Digital Download Limit Without Losing 300 DPI Quality](https://ratios.meloza.app/etsy-20mb-digital-download-limit-fix.html): Getting 'File is too large (max 20MB)' on Etsy digital downloads? Learn why PNGs bloat to 45MB and how to pack 300 DPI print-ready wall art ZIPs under 20MB in 3 seconds.
+
+## Sister Zero-Subscription Tools by Meloza
+- [LocalLedger](https://ledger.meloza.app): 100% offline browser bank statement PDF to CSV, Excel, QuickBooks (.qbo) & Xero converter ($24 once).
+- [MarginKit](https://marginkit.meloza.app): Global SaaS payment fee & LLM API profit margin calculators.
+- [MCPKit](https://mcpkit.meloza.app): Visual Model Context Protocol (MCP) & AI coding rules (`CLAUDE.md`, `.cursor/rules`) generators.
+- [Meloza Play](https://play.meloza.app): Daily logic puzzle arcade & printable A4 PDF puzzle books.
