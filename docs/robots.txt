@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ratios.meloza.app/sitemap.xml

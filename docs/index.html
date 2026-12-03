@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RatioPack — 1-Click Etsy Wall Art 5-Ratio &amp; 300 DPI ZIP Packer ($19 Once)</title>
+  <meta name="description" content="Turn 1 high-res wall art file into all 5 Etsy print ratios (2:3, 3:4, 4:5, 11:14, ISO) at true 300 DPI under Etsy's 20MB limit. 100% browser-local, zero subscription." />
+  <link rel="canonical" href="https://ratios.meloza.app/" />
+  <meta property="og:title" content="RatioPack — 1-Click Etsy Wall Art 5-Ratio 300 DPI Packer ($19 Once)" />
+  <meta property="og:description" content="Stop paying $20/mo to resize Etsy printable wall art. Drop 1 image → get 5 true 300-DPI ZIPs under 20MB locally in your browser." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    
+    <header class="site-hdr">
+      <a class="brand" href="./index.html">Ratio<span>Pack</span> <span class="brand-tag">100% Local · 300 DPI</span></a>
+      <nav class="nav-links"><a href="#tool">Live Tool</a><a href="#why">Why $19 Once?</a><a href="#pricing" class="cta-sm">Get Lifetime Pro ($19)</a></nav>
+    </header>
+    
+        <section class="hero">
+          <div class="eyebrow">Built from r/EtsySellers complaints · Zero monthly subscription</div>
+          <h1>Stop Paying $20/mo to Resize Etsy Wall Art Into 5 Ratios.</h1>
+          <p class="lead">
+            Drop 1 master artwork → instantly get all <strong>5 standard print ratios</strong> (2:3, 3:4, 4:5, 11:14, ISO A1–A5)
+            at <strong>true 300 DPI</strong>, auto-checked under <strong>Etsy's 20MB limit</strong>, plus a ready-to-attach
+            Customer Print Sizing Guide. 100% offline in your browser.
+          </p>
+          <div class="trust-strip">
+            <span>✓ 0 KB uploaded (artwork stays on your machine)</span>
+            <span>✓ True 300 DPI JFIF metadata verified</span>
+            <span>✓ Auto-fits Etsy's 20MB per-file cap</span>
+            <span>✓ Pay $19 once — keep offline forever</span>
+          </div>
+          
+        <div class="video-showcase">
+          <video autoplay muted loop playsinline controls poster="./assets/demo-poster.jpg">
+            <source src="./assets/ratiopack-demo-16x9.mp4" type="video/mp4" />
+          </video>
+        </div>
+        </section>
+
+    <section class="tool-shell" id="tool">
+      <div class="tool-topbar">
+        <span class="pro-badge" id="rp-pro-badge">Loading...</span>
+        <span class="privacy-pill">🔒 0 KB Uploaded · 100% Client-Side</span>
+      </div>
+
+      <div class="dropzone" id="rp-dropzone">
+        <input type="file" id="rp-file-input" accept="image/png,image/jpeg,image/webp" hidden />
+        <h3>Drop Your Master Artwork Here (PNG / JPG / WebP)</h3>
+        <p>Or test the entire 5-ratio 300-DPI pipeline right now with our built-in 2400×3000 gallery print:</p>
+        <div class="drop-actions">
+          <button type="button" class="btn btn-dark" onclick="event.stopPropagation();document.getElementById('rp-file-input').click();">Choose Artwork File</button>
+          <button type="button" class="btn btn-ghost" id="rp-btn-sample">✨ Load Sample Botanical Print (1-Click Demo)</button>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="ctrl">
+          <label for="rp-crop-mode">Framing / Crop Mode</label>
+          <select id="rp-crop-mode">
+            <option value="center">Smart Center Crop (Full Bleed)</option>
+            <option value="mat">Gallery Mat Border (Zero Cropping!)</option>
+            <option value="top">Top Focus Crop</option>
+            <option value="bottom">Bottom Focus Crop</option>
+          </select>
+        </div>
+        <div class="ctrl">
+          <label for="rp-orientation">Orientation</label>
+          <select id="rp-orientation">
+            <option value="portrait">Portrait (Vertical Wall Art)</option>
+            <option value="landscape">Landscape (Horizontal Wall Art)</option>
+          </select>
+        </div>
+        <div class="ctrl">
+          <label for="rp-shop-name">Your Etsy Shop Name (for Print Guide)</label>
+          <input id="rp-shop-name" type="text" placeholder="e.g. Sunlit Print Studio" value="Sunlit Print Studio" />
+        </div>
+      </div>
+
+      <div class="rp-status" id="rp-status">Ready — drop an image or click "Load Sample Botanical Print" to inspect all 5 Etsy print ratios live.</div>
+
+      <div class="ratio-grid" id="rp-ratio-grid"></div>
+
+      <div class="export-bar">
+        <button type="button" class="btn btn-ghost" id="rp-btn-export-free">⬇ Try Free Export: 4:5 Ratio (300 DPI ZIP)</button>
+        <button type="button" class="btn btn-ghost" id="rp-btn-export-guide">📄 Download Customer Print Sizing Guide</button>
+        <button type="button" class="btn btn-primary" id="rp-btn-export-all">🔒 Unlock All 5 Ratios ($19 One-Time)</button>
+      </div>
+    </section>
+
+    
+        <section class="section" id="why">
+          <h2>Why Etsy Sellers Are Ditching Monthly Resizer Subscriptions</h2>
+          <p class="sub">Every printable wall art listing requires 5 separate aspect ratios at 300 DPI under 20MB. Doing it by hand wastes 30 minutes per listing — paying $15–$30/month eats your shop margin.</p>
+          <div class="compare-grid">
+            <div class="card">
+              <h3>😫 Manual Canva Pro / Photoshop ($15–$23/mo)</h3>
+              <ul>
+                <li>Resize, recrop, rename, and export 5 separate times per artwork</li>
+                <li>Photoshop Actions break on portrait vs landscape files</li>
+                <li>Easy to accidentally export 72 DPI or exceed Etsy's 20MB ZIP cap</li>
+                <li>$180–$276/year forever just to crop rectangles</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>☁️ Cloud Resizer SaaS ($19–$30/mo)</h3>
+              <ul>
+                <li>Forces you to upload your original high-res art to someone else's server</li>
+                <li>Monthly credit limits and surprise auto-renewals</li>
+                <li>Stop paying → lose access to your own workflow</li>
+              </ul>
+            </div>
+            <div class="card" style="border-color:#d95d39;background:#fffaf8;">
+              <h3>⚡ RatioPack Local Studio ($19 Once)</h3>
+              <ul>
+                <li><strong>100% browser-local</strong> — works even on airplane mode, 0 bytes uploaded</li>
+                <li><strong>All 5 ratios in 1 click</strong>: 2:3, 3:4, 4:5, 11:14, ISO A-Series</li>
+                <li><strong>True 300 DPI binary JFIF header</strong> + auto &lt;20MB smart compression</li>
+                <li><strong>Bonus Customer Print Guide</strong> personalized with your Etsy shop name</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="pricing">
+          <div class="pricing-box">
+            <div class="pricing-top">
+              <div>
+                <div style="color:#f59e0b;font-weight:800;font-size:0.82rem;text-transform:uppercase;letter-spacing:0.06em;">Founding Seller One-Time Pass</div>
+                <h2 style="text-align:left;margin:4px 0 0;color:#fff;">RatioPack Pro + Offline App</h2>
+              </div>
+              <div class="price-tag">$19 <small>USD once · no subscription</small></div>
+            </div>
+            <ul>
+              <li>✓ 1-Click export all 5 Etsy ratios (2:3, 3:4, 4:5, 11:14, ISO)</li>
+              <li>✓ True 300 DPI JFIF header injection verified</li>
+              <li>✓ Smart &lt;20MB Etsy ZIP packager (never rejected)</li>
+              <li>✓ Gallery Mat Border mode (zero artwork cropping)</li>
+              <li>✓ Custom Shop Name on Customer Print Sizing Guide</li>
+              <li>✓ Instant download: Standalone Offline HTML5 App (.zip)</li>
+            </ul>
+            <a class="btn btn-primary" href="https://www.creem.io/product/prod_1hjdqu0FHcEAJrnisF2GaI" target="_blank" rel="noopener">
+              Get RatioPack Pro Lifetime ($19 One-Time) →
+            </a>
+            <div class="guarantee">Instant automated download after Creem checkout · 14-day no-questions-asked refund guarantee · Questions? support@meloza.app</div>
+          </div>
+        </section>
+    
+    <footer class="site-ftr">
+      <div>© 2026 RatioPack by Meloza · Built for Etsy printable wall art sellers tired of $20/mo resizer subscriptions.</div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="./terms.html">Terms</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./refund.html">Refunds</a>
+        <a href="mailto:support@meloza.app">support@meloza.app</a>
+      </div>
+    </footer>
+  </div>
+  <script src="./assets/ratiopack.js"></script>
+</body>
+</html>
