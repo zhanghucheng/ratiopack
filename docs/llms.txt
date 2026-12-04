@@ -24,6 +24,7 @@
 - [How to Fix Etsy's 20MB Digital Download Limit Without Losing 300 DPI Quality](https://ratios.meloza.app/etsy-20mb-digital-download-limit-fix.html): Getting 'File is too large (max 20MB)' on Etsy digital downloads? Learn why PNGs bloat to 45MB and how to pack 300 DPI print-ready wall art ZIPs under 20MB in 3 seconds.
 
 ## Sister Zero-Subscription Tools by Meloza
+- [StepCast](https://stepcast.meloza.app): 15-second auto-zoom interactive SOP, bug-repro & 1280px Loupe Poster recorder for Mac, Windows, Chrome & Firefox ($0 Free / $9 Pro).
 - [LocalLedger](https://ledger.meloza.app): 100% offline browser bank statement PDF to CSV, Excel, QuickBooks (.qbo) & Xero converter ($24 once).
 - [MarginKit](https://marginkit.meloza.app): Global SaaS payment fee & LLM API profit margin calculators.
 - [MCPKit](https://mcpkit.meloza.app): Visual Model Context Protocol (MCP) & AI coding rules (`CLAUDE.md`, `.cursor/rules`) generators.
