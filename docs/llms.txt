@@ -25,6 +25,7 @@
 
 ## Sister Zero-Subscription Tools by Meloza
 - [StepCast](https://stepcast.meloza.app): 15-second auto-zoom interactive SOP, bug-repro & 1280px Loupe Poster recorder for Mac, Windows, Chrome & Firefox ($0 Free / $9 Pro).
+- [PatentGrow](https://patentgrow.meloza.app): Local-first air-gapped AI patent drafting & Draw.io SVG drawing workbench for Mac & Windows ($0 Free / $19 Pro).
 - [LocalLedger](https://ledger.meloza.app): 100% offline browser bank statement PDF to CSV, Excel, QuickBooks (.qbo) & Xero converter ($24 once).
 - [MarginKit](https://marginkit.meloza.app): Global SaaS payment fee & LLM API profit margin calculators.
 - [MCPKit](https://mcpkit.meloza.app): Visual Model Context Protocol (MCP) & AI coding rules (`CLAUDE.md`, `.cursor/rules`) generators.
